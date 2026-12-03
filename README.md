@@ -50,13 +50,6 @@ Perfect for real estate visualization, interior decorators, home remodeling insp
 
 ---
 
-## 🖼️ Screenshots
-
-![Screenshot 1](./screenshots/s1.png)
-![Screenshot 2](./screenshots/s2.png)
-![Screenshot 3](./screenshots/s3.png)
-![Screenshot 4](./screenshots/s4.png)
-![Screenshot 4](./screenshots/s5.png)
 
 ---
 
@@ -142,21 +135,6 @@ POST /api/try-on
 ## 🤝 Contributing
 
 Pull requests are welcome! If you have suggestions for new design types, prompt enhancements, or UI improvements — feel free to fork and contribute.
-
----
-
-## 📄 LICENSE
-
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/4.0/">
-  <img alt="Creative Commons Licence" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-nd/4.0/88x31.png" />
-</a>
-<br />
-This work is licensed under a 
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-nd/4.0/">
-  Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License
-</a>.
-
----
 
 ## 💡 Inspiration
 
