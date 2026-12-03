@@ -1,0 +1,2 @@
+# RENVISION-AI-Intelligent-Constraint-Aware-Interior-Renovation-Budget-Optimization-System
+ReNVISION AI is an intelligent home interior renovation platform that transforms a single room photograph into multiple AI-generated renovation concepts. The system uses Gemini Vision to analyze the uploaded room — detecting furniture, dimensions, materials, and spatial layout. A Groq-powered LLM then generates 4–7 distinct design directions.
