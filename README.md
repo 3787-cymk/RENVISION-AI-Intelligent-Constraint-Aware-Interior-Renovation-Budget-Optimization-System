@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Gen AI Home Interior Designer
 
 The redesign renderer runs locally with Stable Diffusion XL image-to-image on Apple Silicon.
@@ -160,3 +161,7 @@ This work is licensed under a
 ## 💡 Inspiration
 
 This project showcases how **multimodal AI** can revolutionize interior design — enabling users to envision complete transformations of their living spaces, instantly and photorealistically.
+=======
+# RENVISION-AI-Intelligent-Constraint-Aware-Interior-Renovation-Budget-Optimization-System
+ReNVISION AI is an intelligent home interior renovation platform that transforms a single room photograph into multiple AI-generated renovation concepts. The system uses Gemini Vision to analyze the uploaded room — detecting furniture, dimensions, materials, and spatial layout. A Groq-powered LLM then generates 4–7 distinct design directions.
+>>>>>>> 5227317730e878aa9f626036c433b06290a5e53a
