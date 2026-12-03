@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(../myenv/bin/python -m pytest tests/ -q)",
+      "Bash(../myenv/bin/python -c ' *)",
+      "Bash(sleep 90; echo \"--- output so far ---\"; cat \"/private/tmp/claude-501/-Users-archijain-Downloads-Gen-AI-Home-Interior-Designer-FIXED-6-source-2/dcc0bc55-0658-49f1-8f94-7fd813c99f0a/tasks/b4srp2rk7.output\" 2>/dev/null; echo \"--- render file ---\"; ls -la /tmp/render_test.jpg 2>/dev/null || echo \"not yet\")",
+      "Bash(awk '{print $2, $3\"%cpu\", $4\"%mem\", $11, $12}')",
+      "Bash(awk '{print $2,$3\"cpu\",$4\"mem\"}')",
+      "Bash(nohup ../myenv/bin/python -u -c ' *)",
+      "Bash(echo \"started pid $!\")",
+      "Bash(npx vite *)",
+      "Bash(echo \"started $!\")",
+      "Bash(sleep 105; cat /tmp/concepts_run.log 2>/dev/null | grep -vE \"FutureWarning|warnings.warn|torchvision|deprecated|ImageProcessor|symlinks|AutoencoderKL|it/s|it\\\\]|deprecate\"; echo \"---\"; ls -la /tmp/concept_0.jpg /tmp/concept_1.jpg 2>/dev/null; ps -p 39145 >/dev/null && echo RUNNING || echo ENDED)",
+      "Bash(rm -f /tmp/concept_0.jpg /tmp/concept_1.jpg /tmp/concepts_run.log; echo cleaned)",
+      "Bash(cd \"/Users/archijain/Downloads/Gen-AI-Home-Interior-Designer-FIXED-6-source 2/frontend\" && npx vite build 2>&1 | tail -3; rm -f /tmp/balcony_test.jpg /tmp/balcony_sparse.jpg /tmp/balcony_072.jpg /tmp/balcony_run.log /tmp/balcony_sparse_run.log /tmp/b072.log; echo cleaned)",
+      "Bash(../myenv/bin/python -c \"import providers.config as c; print\\('sparse strength', c.ProviderConfig.local_sdxl_sparse_strength, '| steps', c.ProviderConfig.local_sdxl_steps\\)\")",
+      "Read(//Users/archijain/Downloads/backend/**)",
+      "Read(//Users/archijain/Downloads/backend/providers/**)",
+      "Bash(sleep 110; grep -E \"Retreat|Oasis|Lounge|DISTINCT|Error|error|Traceback\" /tmp/themes.log | head; ls -la /tmp/theme_0.jpg /tmp/theme_1.jpg 2>/dev/null; ps -p 53617 >/dev/null && echo RUNNING || echo ENDED)",
+      "Bash(rm -f /tmp/theme_0.jpg /tmp/theme_1.jpg /tmp/themes.log)"
+    ]
+  }
+}

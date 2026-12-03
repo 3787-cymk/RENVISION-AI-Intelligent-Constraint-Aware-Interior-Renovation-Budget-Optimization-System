@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/* Tailwind v4 defaults dark: to the OS prefers-color-scheme setting. This app
+   toggles a `dark` class on <html> instead (see setThemeMode in App.jsx), so
+   we need to explicitly tell Tailwind to key dark: off that class - without
+   this line the in-app light/dark toggle button does nothing, and dark:
+   utility classes only activate based on the OS theme, causing mismatched
+   text/background colors regardless of what the toggle shows. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* All colors, buttons, links, and headings are styled per-component via
+   Tailwind utility classes in the JSX. Intentionally no global color/background
+   overrides here - the old Vite starter-template defaults (dark button
+   backgrounds, near-white root text, prefers-color-scheme overrides) were
+   leftover scaffolding that fought with the app's own light/dark theme
+   toggle, which was contributing to inconsistent/unreadable button text. */
